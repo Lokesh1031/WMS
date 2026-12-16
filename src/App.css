@@ -1,0 +1,254 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: url('./2148933766.jpg');
+    background-position: bottom;
+    background-attachment: fixed;
+    font-family: "Comfortaa", sans-serif;
+    color: white;
+}
+.weatherApp {
+    min-height: 100vh;
+}
+
+.searchBar {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchBarParentDiv {
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+
+.inputfield {
+    width: 100%;
+    border-radius: 25px;
+    padding: 10px 50px 10px 15px;
+    outline: none;
+    border: 0;
+    color: #222;
+}
+
+.searchButton {
+    position: absolute;
+    right: 8px;
+    top: 3px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.mainContentParentDiv {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: row;
+}
+
+.leftDiv {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.leftChild {
+    background: rgba(212, 212, 212, 0.4);
+    width: 85%;
+    min-height: 40vh;
+    margin: auto;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+}
+
+.currentTempDiv h6 {
+    font-size: larger;
+}
+
+#cityName {
+    font-size: xx-large;
+}
+
+.currentTempDiv h5 {
+    font-size: x-large;
+}
+
+.rightDiv {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-right: 45px;
+}
+
+#comingFiveDaysTitle {
+    font-size: x-large;
+}
+
+.rightRow {
+    width: 100%;
+}
+
+.rowOne {
+    min-height: 27vh;
+}
+
+.extraMetric {
+    background: rgba(212, 212, 212, 0.4);
+    padding: 5% 2%;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    align-items: center;
+}
+
+.rowTwo {
+    min-height: 27vh;
+}
+
+.rowTwoDiv {
+    background: rgba(212, 212, 212, 0.4);
+    backdrop-filter: blur(15px);
+    width: 48%;
+    min-height: 85%;
+    border-radius: 15px;
+}
+
+.todayTempParentDiv {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.todayTemp {
+    background: rgba(212, 212, 212, 0.4);
+    min-width: 100px;
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.forecastRow {
+    gap: 5px;
+    font-size: 13px;
+}
+
+.errorMessage,
+.loadingMessage {
+    text-align: center;
+    margin: 5px auto 15px;
+    color: white;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+    .searchBar {
+        width: 100%;
+    }
+
+    .searchBarParentDiv {
+        width: 85%;
+    }
+
+    .mainContentParentDiv {
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .leftDiv,
+    .rightDiv {
+        width: 100%;
+    }
+
+    .leftDiv {
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .leftChild {
+        width: 85%;
+        min-height: auto;
+        padding: 20px !important;
+    }
+
+    .rightDiv {
+        padding: 0 7.5%;
+    }
+
+    .rightRow {
+        width: 100%;
+    }
+
+    .rowOne {
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 12px;
+    }
+
+    .extraMetric {
+        width: 48%;
+        padding: 15px 10px;
+    }
+
+    .rowTwo {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .rowTwoDiv {
+        width: 100%;
+        min-height: 160px;
+    }
+
+    .todayTempParentDiv {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .todayTemp {
+        min-width: 100px;
+        flex-shrink: 0;
+    }
+
+    .forecastRow {
+        flex-wrap: wrap;
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .extraMetric {
+        width: 100%;
+    }
+
+    .sunRise .d-flex {
+        gap: 5px;
+    }
+
+    .sunRise img {
+        width: 40px;
+    }
+
+    .sunRise h5 {
+        font-size: 13px;
+    }
+}
