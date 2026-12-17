@@ -125,7 +125,7 @@ function App() {
     return (
         <div className="weatherApp">
 
-            {/* Search Bar */}
+
             <form className="searchBar" onSubmit={handleSearch}>
                 <div className="searchBarParentDiv">
                     <input
@@ -145,13 +145,13 @@ function App() {
             {error && <p className="errorMessage">{error}</p>}
             {loading && <p className="loadingMessage">Loading weather data...</p>}
 
-            {/* Main Content */}
+
             <div className="mainContentParentDiv">
 
-                {/* Left Side */}
+
                 <div className="leftDiv">
 
-                    {/* Current Weather */}
+
                     <div className="currentTempDiv leftChild p-3 d-flex flex-column gap-2">
                         <h6 className="m-0" id="cityName">
                             {weather?.name || "City Name"}
@@ -224,10 +224,7 @@ function App() {
                     </div>
                 </div>
 
-                {/* Right Side */}
                 <div className="rightDiv">
-
-                    {/* Weather Metrics */}
                     <div className="rightRow rowOne d-flex gap-2 justify-content-between align-items-center">
 
                         <div className="extraMetric d-flex gap-3">
@@ -275,7 +272,6 @@ function App() {
                         </div>
                     </div>
 
-                    {/* AQI and Sunrise Sunset */}
                     <div className="rightRow rowTwo d-flex justify-content-between align-items-center">
 
                         <div className="AQI rowTwoDiv p-3 d-flex flex-column gap-2">
@@ -336,7 +332,6 @@ function App() {
                         </div>
                     </div>
 
-                    {/* Today's Forecast */}
                     <div className="rightRow rowThree d-flex flex-column gap-2">
                         <h5 className="m-0">Today</h5>
 
